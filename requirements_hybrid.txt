@@ -1,0 +1,11 @@
+streamlit
+pymupdf
+python-dotenv
+langchain-openai
+langchain-core
+langchain-text-splitters
+langchain-community
+langchain-qdrant
+qdrant-client
+fastembed
+tavily-python
